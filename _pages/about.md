@@ -33,6 +33,7 @@ My research interests include **Recommendation System** and **Time Series Foreca
 <div class="news-ticker" role="region" aria-label="Latest news" tabindex="0">
   <div class="news-ticker__track">
     <ul class="news-ticker__list">
+      <li class="news-ticker__item"><strong class="news-ticker__date">2026.12.16</strong><span>🎉🎉 Our paper “Content Depth Matters in Short-Video Recommendation: Rethinking the Attention Economy” has been accepted by <strong>ICLR 2027</strong>! See you in California 🌴!</span></li>
       <li class="news-ticker__item"><strong class="news-ticker__date">2026.08.28</strong><span>🎉🎉 RuiJun Boss 🐨 and I got together 👫💕.</span></li>
       <li class="news-ticker__item"><strong class="news-ticker__date">2026.04.22</strong><span>🎉🎉 My Google Scholar citations have reached <strong>100</strong>! Thanks to all the researchers for their interest in our work.</span></li>
       <li class="news-ticker__item"><strong class="news-ticker__date">2026.04.08</strong><span>🎉🎉 I was excited to join AAII at the UTS as a Ph.D. student! Looking forward to an exciting research journey!</span></li>
@@ -50,9 +51,17 @@ My research interests include **Recommendation System** and **Time Series Foreca
 
 ## Recommender System
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='./images/papers/SCOPE-Bench.png' alt="sym" width="600" height="600"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Liwei Deng**, Jing Jiang, Zhiwei Li<sup>&dagger;</sup>, Yang Wang, Guodong Long. “Content Depth Matters in Short-Video Recommendation: Rethinking the Attention Economy” accepted by *International Conference on Learning Representations* (ICLR) [Project](https://liweidengdavid.github.io/SCOPE-Bench/) [PDF](https://arxiv.org/abs/2608.13990) [Code](https://github.com/LiweiDengDavid/SCOPE-Bench)
+
+</div>
+</div>
+
 *Under Review:*
 
-- **Liwei Deng**, Jing Jiang, Zhiwei Li<sup>&dagger;</sup>, Yang Wang, Guodong Long. “Content Depth Matters in Short-Video Recommendation: Rethinking the Attention Economy” [Project](https://liweidengdavid.github.io/SCOPE-Bench/) [PDF](https://arxiv.org/abs/2608.13990) [Code](https://github.com/LiweiDengDavid/SCOPE-Bench)
+- **Liwei Deng**, Jing Jiang, Zhiwei Li<sup>&dagger;</sup>, Allison Clarke, Qinghua Lu, Guodong Long. “RecTaste-Bench: Do Short-Video Recommenders Have Good Taste?”
 
 ## Intelligent Transportation
 
