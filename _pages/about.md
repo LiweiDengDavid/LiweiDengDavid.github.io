@@ -47,69 +47,93 @@ My research interests include **Recommendation System** and **Time Series Foreca
 
 # 📝 Publications 
 
-\* equal contribution; <sup>&dagger;</sup> Corresponding author
+<p class="pub-note">* Equal contribution &nbsp;·&nbsp; <sup>&dagger;</sup> Corresponding author &nbsp;·&nbsp; CCF: 2026 list &nbsp;·&nbsp; CAS: 2025 journal ranking</p>
 
 ## Recommender System
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='./images/papers/SCOPE-Bench-cover.jpg' alt="sym" width="600" height="600"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Liwei Deng**, Jing Jiang, Zhiwei Li<sup>&dagger;</sup>, Yang Wang, Guodong Long. “Content Depth Matters in Short-Video Recommendation: Rethinking the Attention Economy” accepted by *International Conference on Learning Representations* (ICLR) [Project](https://liweidengdavid.github.io/SCOPE-Bench/) [PDF](https://arxiv.org/abs/2608.13990) [Code](https://github.com/LiweiDengDavid/SCOPE-Bench)
-
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICLR 2027</div><img src="./images/papers/SCOPE-Bench-cover.jpg" alt="SCOPE-Bench" width="600" height="600"></div></div>
+<div class="paper-box-text">
+<div class="pub-title">Content Depth Matters in Short-Video Recommendation: Rethinking the Attention Economy</div>
+<div class="pub-authors"><span class="pub-me">Liwei Deng</span>, Jing Jiang, Zhiwei Li<sup>&dagger;</sup>, Yang Wang, Guodong Long</div>
+<div class="pub-venue"><span class="pub-venue__name">ICLR 2027</span><span class="pub-tag pub-tag--top">CCF-A</span><span class="pub-tag pub-tag--top">Top AI Conference</span></div>
+<div class="pub-links"><a href="https://liweidengdavid.github.io/SCOPE-Bench/">Project</a><a href="https://arxiv.org/abs/2608.13990">PDF</a><a href="https://github.com/LiweiDengDavid/SCOPE-Bench">Code</a></div>
 </div>
 </div>
 
-*Under Review:*
-
-- **Liwei Deng**, Jing Jiang, Zhiwei Li<sup>&dagger;</sup>, Allison Clarke, Qinghua Lu, Guodong Long. “RecTaste-Bench: Do Short-Video Recommenders Have Good Taste?”
+<div class="pub-subhead">Under Review</div>
+<ul class="pub-list">
+<li>
+<div class="pub-title">RecTaste-Bench: Do Short-Video Recommenders Have Good Taste?</div>
+<div class="pub-authors"><span class="pub-me">Liwei Deng</span>, Jing Jiang, Zhiwei Li<sup>&dagger;</sup>, Allison Clarke, Qinghua Lu, Guodong Long</div>
+</li>
+</ul>
 
 ## Intelligent Transportation
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TII 2026</div><img src='./images/papers/STD2Vformer.png' alt="sym" width="600" height="600"></div></div>
-<div class='paper-box-text' markdown="1">
-**Liwei Deng**, Hao Wang<sup>&dagger;</sup>, et al., "STD2Vformer: A Free-Form Spatiotemporal Forecasting Model," published by *IEEE Transactions on Industrial Informatics* (TII) [Project](https://github.com/LiweiDengDavid/STD2Vformer) [PDF](https://ieeexplore.ieee.org/document/11417930)
-
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">TII 2026</div><img src="./images/papers/STD2Vformer.png" alt="STD2Vformer" width="600" height="600"></div></div>
+<div class="paper-box-text">
+<div class="pub-title">STD2Vformer: A Free-Form Spatiotemporal Forecasting Model</div>
+<div class="pub-authors"><span class="pub-me">Liwei Deng</span>, Hao Wang<sup>&dagger;</sup>, et al.</div>
+<div class="pub-venue"><span class="pub-venue__name">IEEE TII 2026</span><span class="pub-tag pub-tag--top">CAS Q1 TOP</span></div>
+<div class="pub-links"><a href="https://github.com/LiweiDengDavid/STD2Vformer">Project</a><a href="https://ieeexplore.ieee.org/document/11417930">PDF</a></div>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNNLS 2025</div><img src='./images/papers/D2Vformer.png' alt="sym" width="600" height="600"></div></div>
-<div class='paper-box-text' markdown="1">
-
-Xiaobao Song, Hao Wang<sup>&dagger;</sup>, **Liwei Deng**, et al.,"D2Vformer: A Flexible Time Series Prediction Model Based on Time Position Embedding"  published by *IEEE Transactions on Neural Networks and Learning Systems* (TNNLS)  [Project](https://github.com/TeamofHaoWang/D2Vformer) [PDF](https://ieeexplore.ieee.org/document/11277393) [中文解读](https://mp.weixin.qq.com/s/6v5dryjE4lk4nlFWeMz-JA)
-
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">TNNLS 2025</div><img src="./images/papers/D2Vformer.png" alt="D2Vformer" width="600" height="600"></div></div>
+<div class="paper-box-text">
+<div class="pub-title">D2Vformer: A Flexible Time Series Prediction Model Based on Time Position Embedding</div>
+<div class="pub-authors">Xiaobao Song, Hao Wang<sup>&dagger;</sup>, <span class="pub-me">Liwei Deng</span>, et al.</div>
+<div class="pub-venue"><span class="pub-venue__name">IEEE TNNLS 2025</span><span class="pub-tag pub-tag--top">CAS Q1 TOP</span><span class="pub-tag">CCF-B</span></div>
+<div class="pub-links"><a href="https://github.com/TeamofHaoWang/D2Vformer">Project</a><a href="https://ieeexplore.ieee.org/document/11277393">PDF</a><a href="https://mp.weixin.qq.com/s/6v5dryjE4lk4nlFWeMz-JA">中文解读</a></div>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RA-L 2025 & ICRA 2026</div><img src='./images/papers/SAC-GRU.png' alt="sym" width="600" height="600"></div></div>
-<div class='paper-box-text' markdown="1">
-
-Shiyao Zhang, **Liwei Deng**, Shuyu Zhang<sup>&dagger;</sup>, Weijie Yuan<sup>&dagger;</sup>, and Hong Zhang, "Unveiling Uncertainty-Aware Autonomous Cooperative Learning Based Planning Strategy" published by *IEEE Robotics and Automation Letters* (RA-L) [PDF](https://ieeexplore.ieee.org/document/11204522)
-
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">RA-L 2025 &amp; ICRA 2026</div><img src="./images/papers/SAC-GRU.png" alt="SAC-GRU" width="600" height="600"></div></div>
+<div class="paper-box-text">
+<div class="pub-title">Unveiling Uncertainty-Aware Autonomous Cooperative Learning Based Planning Strategy</div>
+<div class="pub-authors">Shiyao Zhang, <span class="pub-me">Liwei Deng</span>, Shuyu Zhang<sup>&dagger;</sup>, Weijie Yuan<sup>&dagger;</sup>, Hong Zhang</div>
+<div class="pub-venue"><span class="pub-venue__name">IEEE RA-L 2025 &amp; ICRA 2026</span><span class="pub-tag pub-tag--top">Top Robotics Conference</span><span class="pub-tag">CCF-B</span></div>
+<div class="pub-links"><a href="https://ieeexplore.ieee.org/document/11204522">PDF</a></div>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Artificial Intelligence Review 2024</div><img src='./images/papers/Time Series Survey.png' alt="survey" width="600" height="600"></div></div>
-<div class='paper-box-text' markdown="1">
-
-Xiaobao Song, **Liwei Deng**, Hao Wang<sup>&dagger;</sup> and et al. "Deep Learning-based Time Series Forecasting" published by *Artificial Intelligence Review*  [Project](https://github.com/TCCofWANG/Deep-Learning-based-Time-Series-Forecasting) <span style="display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;"><a href="https://doi.org/10.1007/s10462-024-10989-8">PDF</a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=KFB6PKcAAAAJ&amp;citation_for_view=KFB6PKcAAAAJ:u-x6o8ySG0sC"><img class="show_paper_citations" data-paper-id="KFB6PKcAAAAJ:u-x6o8ySG0sC" alt="Google Scholar citations" style="display: none; vertical-align: middle;"></a></span>
-
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">AI Review 2024</div><img src="./images/papers/Time Series Survey.png" alt="Time series forecasting survey" width="600" height="600"></div></div>
+<div class="paper-box-text">
+<div class="pub-title">Deep Learning-based Time Series Forecasting</div>
+<div class="pub-authors">Xiaobao Song, <span class="pub-me">Liwei Deng</span>, Hao Wang<sup>&dagger;</sup>, et al.</div>
+<div class="pub-venue"><span class="pub-venue__name">Artificial Intelligence Review 2024</span><span class="pub-tag pub-tag--top">CAS Q1 TOP</span></div>
+<div class="pub-links"><a href="https://github.com/TCCofWANG/Deep-Learning-based-Time-Series-Forecasting">Project</a><a href="https://doi.org/10.1007/s10462-024-10989-8">PDF</a><a class="pub-cite" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=KFB6PKcAAAAJ&amp;citation_for_view=KFB6PKcAAAAJ:u-x6o8ySG0sC"><img class="show_paper_citations" data-paper-id="KFB6PKcAAAAJ:u-x6o8ySG0sC" alt="Google Scholar citations" style="display: none; vertical-align: middle;"></a></div>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">计算机工程与应用 2024</div><img src='./images/papers/DeepTD-LSP.png' alt="sym" width="600" height="600"></div></div>
-<div class='paper-box-text' markdown="1">
-
-宋晓宝，**邓力玮**，王浩<sup>&dagger;</sup>等人 "基于深度学习和时序拆解的长期时序预测模型" published by *计算机工程与应用* (北大核心) [Project](https://github.com/TCCofWANG/Deep_Time_Series) [PDF](http://cea.ceaj.org/CN/10.3778/j.issn.1002-8331.2408-0176)
-
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">计算机工程与应用 2024</div><img src="./images/papers/DeepTD-LSP.png" alt="DeepTD-LSP" width="600" height="600"></div></div>
+<div class="paper-box-text">
+<div class="pub-title">基于深度学习和时序拆解的长期时序预测模型</div>
+<div class="pub-authors">宋晓宝，<span class="pub-me">邓力玮</span>，王浩<sup>&dagger;</sup>，等</div>
+<div class="pub-venue"><span class="pub-venue__name">计算机工程与应用 2024</span><span class="pub-tag">北大核心</span></div>
+<div class="pub-links"><a href="https://github.com/TCCofWANG/Deep_Time_Series">Project</a><a href="http://cea.ceaj.org/CN/10.3778/j.issn.1002-8331.2408-0176">PDF</a></div>
 </div>
 </div>
 
-*Under Review:*
-
-- **Liwei Deng**\*, Qingxiang Liu<sup>\* &dagger;</sup>, Xinhe Niu, Shengchao Chen, Sheng Sun, Yuankai Wu, Guodong Long, Yuxuan Liang<sup>&dagger;</sup>.“Discrete Prototypical Memories for Federated Time Series Foundation Models” [Project](https://github.com/LiweiDengDavid/FeDPM) [PDF](https://arxiv.org/abs/2604.04475)
-- Xiaobao Song, Dong Wang, **Liwei Deng**, …, Hao Wang<sup>&dagger;</sup>. “PISDNet: Prototype-Informed State Decoupling Network for Inductive Spatio-Temporal Forecasting With Dynamic Unobserved Nodes” under review at *IEEE Transactions on Industrial Informatics* (TII).
-- **Liwei Deng**, Hao Wang<sup>&dagger;</sup> and et al.“Patch Attention Based Adaptive Multihead Graph Convolutional Networks for Traffic Flow Forecasting” submitted to *IEEE Transactions on Artificial Intelligence* (TAI) [Project](https://github.com/LiweiDengDavid/PA2MGCN)
-
+<div class="pub-subhead">Under Review</div>
+<ul class="pub-list">
+<li>
+<div class="pub-title">Discrete Prototypical Memories for Federated Time Series Foundation Models</div>
+<div class="pub-authors"><span class="pub-me">Liwei Deng</span>*, Qingxiang Liu*<sup>&dagger;</sup>, Xinhe Niu, Shengchao Chen, Sheng Sun, Yuankai Wu, Guodong Long, Yuxuan Liang<sup>&dagger;</sup></div>
+<div class="pub-links"><a href="https://github.com/LiweiDengDavid/FeDPM">Project</a><a href="https://arxiv.org/abs/2604.04475">PDF</a></div>
+</li>
+<li>
+<div class="pub-title">PISDNet: Prototype-Informed State Decoupling Network for Inductive Spatio-Temporal Forecasting With Dynamic Unobserved Nodes</div>
+<div class="pub-authors">Xiaobao Song, Dong Wang, <span class="pub-me">Liwei Deng</span>, …, Hao Wang<sup>&dagger;</sup></div>
+<div class="pub-venue"><span class="pub-venue__name">Under review at IEEE TII</span></div>
+</li>
+<li>
+<div class="pub-title">Patch Attention Based Adaptive Multihead Graph Convolutional Networks for Traffic Flow Forecasting</div>
+<div class="pub-authors"><span class="pub-me">Liwei Deng</span>, Hao Wang<sup>&dagger;</sup>, et al.</div>
+<div class="pub-venue"><span class="pub-venue__name">Submitted to IEEE TAI</span></div>
+<div class="pub-links"><a href="https://github.com/LiweiDengDavid/PA2MGCN">Project</a></div>
+</li>
+</ul>
 
 
 # 📖 Educations
