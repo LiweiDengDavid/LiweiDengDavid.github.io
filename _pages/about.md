@@ -51,7 +51,7 @@ My research interests include **Recommendation System** and **Time Series Foreca
 
 ## Recommender System
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='./images/papers/SCOPE-Bench.png' alt="sym" width="600" height="600"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='./images/papers/SCOPE-Bench-cover.jpg' alt="sym" width="600" height="600"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Liwei Deng**, Jing Jiang, Zhiwei Li<sup>&dagger;</sup>, Yang Wang, Guodong Long. “Content Depth Matters in Short-Video Recommendation: Rethinking the Attention Economy” accepted by *International Conference on Learning Representations* (ICLR) [Project](https://liweidengdavid.github.io/SCOPE-Bench/) [PDF](https://arxiv.org/abs/2608.13990) [Code](https://github.com/LiweiDengDavid/SCOPE-Bench)
