@@ -24,30 +24,24 @@ Hi, I am **Liwei Deng** (邓力玮), a first-year Ph.D. student at the [Australi
 
 Previously, I received my B.Eng. degree (with **Honors**) from the [College of Electronics and Information Engineering](https://ceie.szu.edu.cn/), [Shenzhen University (SZU)](https://www.szu.edu.cn/) in 2025. 
 
-My research interests include **Recommendation System** and **Time Series Forecasting**. <a href="{{ site.author.googlescholar }}"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=google-scholar&label=Cited%20by&labelColor=f6f6f6&color=9cf&style=flat&logoColor=blue" alt="Cited by" style="vertical-align: middle;"></a>
-
-​	
+My research interests include **Recommender Systems** and **Time Series Forecasting**. <a href="{{ site.author.googlescholar }}"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=google-scholar&label=Cited%20by&labelColor=f6f6f6&color=9cf&style=flat&logoColor=blue" alt="Cited by" style="vertical-align: middle;"></a>
 
 # 🔥 News
 
-<div class="news-ticker" role="region" aria-label="Latest news" tabindex="0">
-  <div class="news-ticker__track">
-    <ul class="news-ticker__list">
-      <li class="news-ticker__item"><strong class="news-ticker__date">2026.12.16</strong><span>🎉🎉 Our paper “Content Depth Matters in Short-Video Recommendation: Rethinking the Attention Economy” has been accepted by <strong>ICLR 2027</strong>! See you in California 🌴!</span></li>
-      <li class="news-ticker__item"><strong class="news-ticker__date">2026.08.28</strong><span>🎉🎉 RuiJun Boss 🐨 and I got together 👫💕.</span></li>
-      <li class="news-ticker__item"><strong class="news-ticker__date">2026.04.22</strong><span>🎉🎉 My Google Scholar citations have reached <strong>100</strong>! Thanks to all the researchers for their interest in our work.</span></li>
-      <li class="news-ticker__item"><strong class="news-ticker__date">2026.04.08</strong><span>🎉🎉 I was excited to join AAII at the UTS as a Ph.D. student! Looking forward to an exciting research journey!</span></li>
-      <li class="news-ticker__item"><strong class="news-ticker__date">2026.01.15</strong><span>🎉🎉 I was granted my student <strong>visa</strong> and will commence my PhD studies at the UTS in April 2026.</span></li>
-      <li class="news-ticker__item"><strong class="news-ticker__date">2025.07.01</strong><span>🎉🎉 I graduated from Shenzhen University with an <strong>Honors Degree</strong> and received the <strong>Outstanding Graduate Award</strong>.</span></li>
-      <li class="news-ticker__item"><strong class="news-ticker__date">2025.02.22</strong><span>🎉🎉 I received my <strong>first citation</strong> on Google Scholar.</span></li>
-      <li class="news-ticker__item"><strong class="news-ticker__date">2021.09.01</strong><span>🎉🎉 I began my undergraduate studies at Shenzhen University (SZU).</span></li>
-    </ul>
-  </div>
+<div class="news-scroll" role="region" aria-label="Latest news" tabindex="0">
+  <div class="cv-row"><div class="cv-date">2026.12.16</div><div class="cv-body">Our paper “Content Depth Matters in Short-Video Recommendation: Rethinking the Attention Economy” has been accepted by <strong>ICLR 2027</strong>! See you in California 🌴!</div></div>
+  <div class="cv-row"><div class="cv-date">2026.08.28</div><div class="cv-body">RuiJun Boss 🐨 and I got together 👫💕.</div></div>
+  <div class="cv-row"><div class="cv-date">2026.04.22</div><div class="cv-body">My Google Scholar citations have reached <strong>100</strong>! Thanks to all the researchers for their interest in our work.</div></div>
+  <div class="cv-row"><div class="cv-date">2026.04.08</div><div class="cv-body">I was excited to join AAII at the UTS as a Ph.D. student! Looking forward to an exciting research journey!</div></div>
+  <div class="cv-row"><div class="cv-date">2026.01.15</div><div class="cv-body">I was granted my student <strong>visa</strong> and will commence my PhD studies at the UTS in April 2026.</div></div>
+  <div class="cv-row"><div class="cv-date">2025.07.01</div><div class="cv-body">I graduated from Shenzhen University with an <strong>Honors Degree</strong> and received the <strong>Outstanding Graduate Award</strong>.</div></div>
+  <div class="cv-row"><div class="cv-date">2025.02.22</div><div class="cv-body">I received my <strong>first citation</strong> on Google Scholar.</div></div>
+  <div class="cv-row"><div class="cv-date">2021.09.01</div><div class="cv-body">I began my undergraduate studies at Shenzhen University (SZU).</div></div>
 </div>
 
 # 📝 Publications 
 
-<p class="pub-note">* Equal contribution &nbsp;·&nbsp; <sup>&dagger;</sup> Corresponding author &nbsp;·&nbsp; CCF: 2026 list &nbsp;·&nbsp; CAS: 2025 journal ranking</p>
+<p class="pub-note">* Equal contribution &nbsp;·&nbsp; <sup>&dagger;</sup> Corresponding author</p>
 
 ## Recommender System
 
@@ -136,63 +130,40 @@ My research interests include **Recommendation System** and **Time Series Foreca
 </ul>
 
 
-# 📖 Educations
+# 📖 Education
 
-<table style="border-collapse: collapse; border: none;">
-  <tr>
-    <td style="border: none; vertical-align: middle;">
-      <img src="./images/school/UTS.png" alt="UTS logo" style="width:200px; vertical-align: middle;">
-    </td>
-    <td style="border: none; vertical-align: middle;">
-      University of Technology Sydney (UTS) <br>
-      <a href="https://www.uts.edu.au/research/centres/australian-artificial-intelligence-institute">Australian Artificial Intelligence Institute (AAII)</a> <br>
-      PhD. Student, supervised by <a href="https://guodonglong.github.io/">Prof. Guodong Long</a>. <br>
-      <i>2026.04 - Present</i>
-    </td>
-  </tr>
-  <tr>
-    <td style="border: none; vertical-align: middle;">
-      <img src="./images/school/SZU.png" alt="SZU logo" style="width:200px; vertical-align: middle;">
-    </td>
-    <td style="border: none; vertical-align: middle;">
-      Shenzhen University (SZU) <br>
-      <a href="https://ceie.szu.edu.cn/">College of Electronics and Information Engineering</a> <br>
-      Graduated with <b>Honors Degree</b> and Awarded <b>Outstanding Graduate Honor</b> of SZU <br>
-      <i>2021.09 - 2025.07</i>
-    </td>
-  </tr>
-</table>
+<div class="cv-list">
+  <div class="edu-row"><div class="edu-logo"><img src="./images/school/UTS.png" alt="UTS logo"></div><div class="cv-body"><div class="cv-title">University of Technology Sydney (UTS)</div><div class="cv-sub">Ph.D. student, <a href="https://www.uts.edu.au/research/centres/australian-artificial-intelligence-institute">Australian Artificial Intelligence Institute (AAII)</a></div><div class="cv-sub">Supervisor: Prof. <a href="https://guodonglong.github.io/">Guodong Long</a></div><div class="cv-sub cv-when">2026.04 – Present</div></div></div>
+  <div class="edu-row"><div class="edu-logo"><img src="./images/school/SZU.png" alt="SZU logo"></div><div class="cv-body"><div class="cv-title">Shenzhen University (SZU)</div><div class="cv-sub">B.Eng., <a href="https://ceie.szu.edu.cn/">College of Electronics and Information Engineering</a></div><div class="cv-sub">Honors Degree · Outstanding Graduate</div><div class="cv-sub cv-when">2021.09 – 2025.07</div></div></div>
+</div>
 
+# 💻 Experience
 
-# 💻 Internships
-
-- *2025.10 - 2026.04*, **Research Assistant**, [The Hong Kong University of Science and Technology (Guangzhou)](https://www.hkust-gz.edu.cn/)
-  - Supervised by Prof. [Yuxuan Liang](https://yuxuanliang.com/), and worked closely with Dr. [Qingxiang Liu](https://scholar.google.com/citations?user=f1_Rw48AAAAJ&hl=zh-CN).
-
-- *2025.05 - 2025.09*, **Research Intern**, [China Southern Power Grid Co., Ltd](https://www.csg.cn/) & [Great Bay University (GBU)](https://www.gbu.edu.cn/)
-  - Supervised by Prof. [Kaixuan Qiu](https://www.gbu.edu.cn/detail/article/910), Prof. [Shiyao Zhang](https://jasonzhangs001.github.io/shiyaozhang/), and Prof. [Guanhua Chen](https://ghchen.me/).
-  - Topic: RAG system and LLM application development.
-
-- *2024.09 - 2025.09*, **Visiting Student**, [Great Bay University](https://www.gbu.edu.cn/)
-  - Supervised by Prof. [Shiyao Zhang](https://jasonzhangs001.github.io/shiyaozhang/), and worked closely with Dr. [Shuyu Zhang](https://lionelsy.github.io/).
-
-- *2022.09 - 2025.01*, **Research Assistant**, [Shenzhen University](https://www.szu.edu.cn/)
-  - Supervised by Prof. [Hao Wang](https://tccofwang.github.io/index.html), and worked closely with Mr. [Xiaobao Song](https://scholar.google.com.hk/citations?user=NlNF6b0AAAAJ&hl=zh-CN).
-
+<div class="cv-list">
+  <div class="cv-row"><div class="cv-date">2025.10 – 2026.04</div><div class="cv-body"><div class="cv-title">Research Assistant</div><div class="cv-sub"><a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a></div><div class="cv-sub">Supervisor: Prof. <a href="https://yuxuanliang.com/">Yuxuan Liang</a> · Worked closely with Dr. <a href="https://scholar.google.com/citations?user=f1_Rw48AAAAJ&amp;hl=zh-CN">Qingxiang Liu</a></div></div></div>
+  <div class="cv-row"><div class="cv-date">2025.05 – 2025.09</div><div class="cv-body"><div class="cv-title">Research Intern</div><div class="cv-sub"><a href="https://www.csg.cn/">China Southern Power Grid Co., Ltd</a> &amp; <a href="https://www.gbu.edu.cn/">Great Bay University (GBU)</a></div><div class="cv-sub">Supervisors: Prof. <a href="https://www.gbu.edu.cn/detail/article/910">Kaixuan Qiu</a>, Prof. <a href="https://jasonzhangs001.github.io/shiyaozhang/">Shiyao Zhang</a>, Prof. <a href="https://ghchen.me/">Guanhua Chen</a></div><div class="cv-sub">Topic: RAG system and LLM application development</div></div></div>
+  <div class="cv-row"><div class="cv-date">2024.09 – 2025.09</div><div class="cv-body"><div class="cv-title">Visiting Student</div><div class="cv-sub"><a href="https://www.gbu.edu.cn/">Great Bay University (GBU)</a></div><div class="cv-sub">Supervisor: Prof. <a href="https://jasonzhangs001.github.io/shiyaozhang/">Shiyao Zhang</a> · Worked closely with Dr. <a href="https://lionelsy.github.io/">Shuyu Zhang</a></div></div></div>
+  <div class="cv-row"><div class="cv-date">2022.09 – 2025.01</div><div class="cv-body"><div class="cv-title">Research Assistant</div><div class="cv-sub"><a href="https://www.szu.edu.cn/">Shenzhen University (SZU)</a></div><div class="cv-sub">Supervisor: Prof. <a href="https://tccofwang.github.io/index.html">Hao Wang</a> · Worked closely with Mr. <a href="https://scholar.google.com.hk/citations?user=NlNF6b0AAAAJ&amp;hl=zh-CN">Xiaobao Song</a></div></div></div>
+</div>
 
 # 🤝 Service
 
-**Reviewer**
-
-- **ICRA 2027**
-- **NeurIPS 2026 @ FMTS**
-- **WWW 2026 @ WebST**
+<div class="cv-list">
+  <div class="cv-row"><div class="cv-date">Reviewer</div><div class="cv-body">ICRA 2027 &nbsp;·&nbsp; FMTS @ NeurIPS 2026 &nbsp;·&nbsp; WebST @ WWW 2026</div></div>
+</div>
 
 # 🎖 Honors and Awards
 
-- *2025.07*, **Outstanding Graduate**, Shenzhen University
-- *2025.07*, **Graduated with Honors**, Shenzhen University
+<div class="cv-list">
+  <div class="cv-row"><div class="cv-date">2025.07</div><div class="cv-body"><strong>Outstanding Graduate</strong>, Shenzhen University</div></div>
+  <div class="cv-row"><div class="cv-date">2025.07</div><div class="cv-body"><strong>Graduated with Honors</strong>, Shenzhen University</div></div>
+</div>
+
+{% comment %}
+Hidden until there is a talk to list. To show it again, remove the comment
+tags here and restore "Invited Talks" in _data/navigation.yml.
 
 # 💬 Invited Talks
 
 - 
+{% endcomment %}
